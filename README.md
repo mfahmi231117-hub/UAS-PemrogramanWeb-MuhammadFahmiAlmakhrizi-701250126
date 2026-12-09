@@ -16,7 +16,6 @@ Aplikasi web sederhana untuk memesan tiket bioskop, dibuat dengan PHP native dan
 | `classes/OrderTiket.php` | Class `OrderTiket` (property private, getter/setter, perhitungan harga dan pembayaran) |
 | `process.php` | Validasi input, membuat object, menyimpan hasil ke session |
 | `index.php` | Form, notifikasi, dan tabel riwayat (Bootstrap 5) |
-| `PANDUAN_PRESENTASI.md` | Panduan demonstrasi video presentasi |
 
 ## Konsep yang Digunakan
 - OOP: class, object, property private, encapsulation, method
@@ -27,7 +26,7 @@ Aplikasi web sederhana untuk memesan tiket bioskop, dibuat dengan PHP native dan
 ## Cara Menjalankan
 1. Salin folder proyek ke `htdocs` (XAMPP).
 2. Jalankan Apache.
-3. Buka `http://localhost/nama-folder/index.php`.
+3. Buka `http://localhost/bioskop/index.php`.
 
 ## Pembuat
 Nama: Muhammad Fahmi Almakhrizi
